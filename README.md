@@ -163,6 +163,11 @@ npm test
 
 ---
 
-## 致谢
+## 致谢与参考项目
 
-- 真题数据源：[ERRRC/xingcezhenti](https://github.com/ERRRC/xingcezhenti)
+感谢以下开源项目、设计范式与技术生态为本项目提供的灵感与基础能力支持：
+
+- **开源真题题库**：[ERRRC/xingcezhenti](https://github.com/ERRRC/xingcezhenti) —— 提供结构化的行测历年真题 Markdown 题库及公式/题目配图，支撑本项目的精选与全量题库同步。
+- **交互设计参考**：**Steam Big Picture Mode / Steam Deck UI** —— 参考其 10-foot 客厅大屏设计语言、封面轮播、发光焦点框、肩键切页及 Quick Access 快捷菜单交互范式。
+- **记忆调度算法**：**SuperMemo SM-2** —— Piotr Wozniak 提出的间隔重复算法，驱动本项目的智能错题复习调度。
+- **核心开源框架与库**：[React](https://react.dev/)、[Vite](https://vite.dev/)、[Tailwind CSS](https://tailwindcss.com/)、[Lucide Icons](https://lucide.dev/)、[KaTeX](https://katex.org/)、[react-markdown](https://github.com/remarkjs/react-markdown)、[Express](https://expressjs.com/)，以及 Node.js 内置 `node:sqlite` 与浏览器原生 **Web Gamepad API** / **Web Audio API**。
