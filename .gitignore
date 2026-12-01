@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build outputs
+client/dist/
+
+# Local question bank, SQLite database, images, and runtime PIDs
+data/
+
+# Temporary UI prototypes
+demo/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
